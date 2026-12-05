@@ -26,3 +26,4 @@ class Termostato:
     @property
     def ftemperatura(self):
         return f'{self.__temperatura}ºC'
+        
