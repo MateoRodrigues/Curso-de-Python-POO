@@ -1,4 +1,6 @@
 from rich import print
+
+
 class Avaliacao:
     def __init__(self, nome:str, disciplina:str, nota:float = 0) -> None:
         self.nome = nome 
@@ -15,4 +17,3 @@ class Avaliacao:
         else:
             print('[red]Nota inválida![/]')
 
-   
