@@ -5,5 +5,6 @@ description = "Repositório de estudos em Python feito por causa do curso de Pyt
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "prompt-toolkit>=3.0.53",
     "rich>=15.0.0",
 ]
